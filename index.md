@@ -79,8 +79,8 @@ description: PhD in Science and Technology for Advanced Therapies (STAT) MD-Work
 <tr class="talk"><td>15:30–16:30</td><td><span class="act">Translational AI in neuroscience</span></td><td><span class="who">Antonio Cerasa, PhD</span><span class="aff">Neuroscientist, Head Neuroimaging Lab, IBSBC-CNR; former Director of the Department of Biomedical Sciences, National Research Council of Italy (CNR)</span></td><td><span class="lbl">Title:</span><span class="talk-title">From brain imaging to clinical impact: AI and translational neuroscience</span><span class="dur">45-minute talk + 15-minute Q&amp;A</span></td></tr>
 <tr class="break"><td>16:30–16:50</td><td>Coffee break</td><td>—</td><td>Break and first opportunity for informal networking.</td></tr>
 <tr class="talk"><td>16:50–17:50</td><td><span class="act">AI and genomic medicine</span></td><td><span class="who">Gennaro Gambardella</span><span class="aff">Tenure-track Researcher in Bioengineering, Scuola Superiore Meridionale; Group Leader, Telethon Institute of Genetics and Medicine (TIGEM), Naples</span></td><td><span class="lbl">Title:</span><span class="talk-title">Beyond Pathogenicity: Can AI Tell Us What Genetic Variants Actually Do?</span><span class="dur">45-minute talk + 15-minute Q&amp;A</span></td></tr>
-<tr class="facil"><td>17:50–18:10</td><td><span class="act">Icebreaker + group formation and mini-challenge kickoff</span></td><td><span class="aff">Facilitators:</span><span class="who">Dr. Stefano Bertacchi</span><span class="who">Prof. Christian Salvatore</span></td><td>Guided activity to help participants get to know one another while also forming the groups that will work together the following day.<br>Each group selects a research case/problem to use in the Day 2 hands-on activities and identifies an initial question to develop.</td></tr>
-<tr class="break"><td>18:10–18:30</td><td>Welcome reception</td><td>—</td><td>Informal networking among PhD students, speakers, and organizers.</td></tr>
+<tr class="facil"><td>17:50–18:30</td><td><span class="act">Icebreaker + group formation and mini-challenge kickoff</span></td><td><span class="aff">Facilitators:</span><span class="who">Dr. Stefano Bertacchi</span><span class="who">Prof. Christian Salvatore</span></td><td>Guided activity to help participants get to know one another while also forming the groups that will work together the following day.<br>Each group selects a research case/problem to use in the Day 2 hands-on activities and identifies an initial question to develop.</td></tr>
+<tr class="break"><td>18:30–19:00</td><td>Welcome reception</td><td>—</td><td>Informal networking among PhD students, speakers, and organizers.</td></tr>
 </tbody></table></div>
 </div>
 <div class="day">
@@ -126,7 +126,7 @@ description: PhD in Science and Technology for Advanced Therapies (STAT) MD-Work
 <p class="lead">In groups of about five, you will turn a real research problem into a one-page proposal for using AI and present it in a short pitch. Nothing has to be built or coded: the aim is to think clearly about the problem, the data and how you would know the idea works.</p>
 <div class="steps">
 <div><span class="lbl">Before the Workshop</span><p>Think of a possible case from your own research.</p></div>
-<div><span class="lbl">Day 1 · 17:50–18:10</span><p>Form your group, choose one case and write an initial question.</p></div>
+<div><span class="lbl">Day 1 · 17:50–18:30</span><p>Form your group, choose one case and write an initial question.</p></div>
 <div><span class="lbl">Day 2 · 15:20–16:10</span><p>Fill in the nine blocks of the AI Canvas and prepare your pitch.</p></div>
 <div><span class="lbl">Day 2 · 16:10–16:55</span><p>Present your canvas: 4 minutes, followed by 2 minutes of questions.</p></div>
 </div>
@@ -182,6 +182,8 @@ description: PhD in Science and Technology for Advanced Therapies (STAT) MD-Work
 <p>Three participants, selected by the Workshop’s Scientific Committee, will be invited to give a 5-minute presentation followed by 3 minutes of questions and discussion. Selected presenters will receive instructions on presentation format and submission in advance.</p>
 <h3>Group activities</h3>
 <p>Participants will work in groups of approximately five on a shared research case or problem, selected during the Day 1 icebreaker and developed through the Day 2 activities. Please bring a laptop and charger for the practical sessions. Any required tools, accounts or preparatory materials will be communicated in advance.</p>
+<h3>Workshop platform</h3>
+<p>During the Workshop you will use <a href="https://stat-workshop.vercel.app">stat-workshop.vercel.app</a>: on Day 1 to answer a short questionnaire used to form the working groups, and on Day 2 for the hands-on exercise with your group. Access codes are given in the room. How it works, step by step: <a href="https://stat-workshop.vercel.app/guide">participant guide</a>.</p>
 <h3>Final group presentations</h3>
 <p>Each group will prepare a 4-minute presentation summarising its research problem, proposed AI-based approach, preliminary output, main limitation and next validation step, followed by 2 minutes of questions and feedback.</p>
 </div>
